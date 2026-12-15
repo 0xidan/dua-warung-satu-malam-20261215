@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DUA WARUNG, SATU MALAM — Spot the Difference</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #14101f; color: #fff7e8; font-family: Georgia, 'Times New Roman', serif;
+         min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  #wrap { width: 1280px; max-width: 100vw; padding: 10px 14px 14px; }
+  canvas { display: block; width: 100%; border-radius: 14px; box-shadow: 0 18px 60px rgba(0,0,0,.55); background:#1d1730; }
+  .hintbar { text-align:center; font-family: Verdana, sans-serif; font-size: 12.5px; color:#cbb8ff; padding-top: 8px; letter-spacing:.02em;}
+  .hintbar b { color:#ffd97a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1252" height="760"></canvas>
+  <div class="hintbar">Klik perbedaan di gambar mana pun &nbsp;·&nbsp; <b>←→↑↓</b> gerakkan bidikan &nbsp;·&nbsp; <b>Enter</b> tandai &nbsp;·&nbsp; <b>H</b> petunjuk &nbsp;·&nbsp; <b>1/2/3</b> level &nbsp;·&nbsp; klik salah = <b>−5 detik</b></div>
+</div>
+<script src="src/helpers.js"></script>
+<script src="src/content.js"></script>
+<script src="src/scene-warung.js"></script>
+<script src="src/scene-pasar.js"></script>
+<script src="src/scene-stasiun.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
